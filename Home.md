@@ -31,5 +31,14 @@ PyChemkin facilitates several tasks that are not directly available or are diffi
 
 ---
 
+## PyChemkin Objects
+Additionally, PyChemkin introduces several concepts to take advantages of the object-orient nature of the Python framework. These objects are:
+
+- **Chemistry Set**: A collection of utilities for managing reaction mechanism, evaluating species properties, and querying rate parameters
+- **Mixture/Stream**: A key feature in PyChemkin that represents a gas mixture/stream based on a **Chemistry Set**
+- **Reactor**: An instance of a Chemkin reactor model that takes an initial **Mixture/Stream** and turn it into a new **Mixture/Stream** (e.g., the solution) by the given model parameters
+
+---
+
 ## Summary
 PyChemkin provides a modern, Pythonic interface to the powerful Chemkin simulation framework, enabling enhanced automation, customization, and streamlined integration into scientific and engineering workflows.
