@@ -1,2 +1,35 @@
-# Introduction
-Welcome to the **PyChemkin** wiki!
+# PyChemkin and Ansys Chemkin
+
+## Overview
+**Ansys Chemkin** is a leading software suite for modeling complex, chemically reacting systems. Extensively validated across a broad range of chemistry applications, it is recognized for its exceptional computational speed and its ability to model idealized reacting flows. These capabilities allow engineers and researchers to obtain critical insights prior to physical or production‑level testing.
+
+**PyChemkin** extends Chemkin functionality into the Python ecosystem, enabling programmatic control, customization, and automation of Chemkin workflows. It provides access to core Chemkin property utilities, reaction rate functions, and commonly used reactor models.
+
+---
+
+## Supported Reactor Models
+PyChemkin offers interfaces to a variety of reactor and flame models, including:
+
+- **Batch reactor model**
+- **0‑D HCCI and SI engine models**
+- **Perfectly stirred reactor**
+- **Plug flow reactor**
+- **Premixed flame models**
+- **Opposed‑flow flame models**
+- **Shock tube (ZND) models**
+
+---
+
+## Enhanced Functionality
+PyChemkin facilitates several tasks that are not directly available or are difficult to perform through the Chemkin GUI:
+
+- Calculation of **fuel‑mixture heating values**
+- **Brute‑force sensitivity analysis** for derived variables (e.g., ignition delay)
+- Allowing the creation of complex models that integrate interactions across different baseline reactor models
+- Support for **flexible input/output workflows** for **Python‑based or file‑based communication** with third‑party applications
+- **Post‑processing and plotting** of simulation results
+
+---
+
+## Summary
+PyChemkin provides a modern, Pythonic interface to the powerful Chemkin simulation framework, enabling enhanced automation, customization, and streamlined integration into scientific and engineering workflows.
