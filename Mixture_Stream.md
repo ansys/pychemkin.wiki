@@ -12,7 +12,7 @@
 
 Closed‑system reactors operate on Mixtures, while open‑system reactors use Streams. Most PyChemkin workflows consist of creating, modifying, and transforming these objects.
 
-<img src="images/mixture_concept.png" alt="Mixture concept" width="300">
+<img src="images/mixture_concept.png" alt="Mixture concept" width="600">
 
 ---
 
