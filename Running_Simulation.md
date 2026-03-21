@@ -6,7 +6,7 @@ Unlike the Ansys Chemkin graphical environment, PyChemkin does not display a v
 <img src="images/workflow.png" alt="Simulation workflow" width="600">
 
 ## Examples
-PyChemkin offers a collection of <a href="https://chemkin.docs.pyansys.com/">online examples</a> designed to help users quickly understand and apply its simulation capabilities. These examples demonstrate how to construct mixtures, configure reactor models, and perform post‑processing within Python.
+PyChemkin offers a collection of <a href="https://chemkin.docs.pyansys.com/version/stable/examples/index.html">online examples</a> designed to help users quickly understand and apply its simulation capabilities. These examples demonstrate how to construct mixtures, configure reactor models, and perform post‑processing within Python.
 
 ## Types of Example Applications
 ### Fundamental Tasks
