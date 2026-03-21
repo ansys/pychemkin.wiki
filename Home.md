@@ -36,7 +36,7 @@ Additionally, PyChemkin introduces several concepts to take advantages of the ob
 
 - **[[Chemistry Set | Chemistry_Set]]**: A collection of utilities for managing reaction mechanism, evaluating species properties, and querying rate parameters
 - **[[Mixture/Stream | Mixture_Stream]]**: A key feature in PyChemkin that represents a gas mixture/stream based on a **Chemistry Set**
-- **Reactor**: An instance of a Chemkin reactor model that takes an initial **Mixture/Stream** and turn it into a new **Mixture/Stream** (e.g., the solution) by the given model parameters
+- **[[Reactor | Reactor_Models]]**: An instance of a Chemkin reactor model that takes an initial **Mixture/Stream** and turn it into a new **Mixture/Stream** (e.g., the solution) by the given model parameters
 
 ---
 
