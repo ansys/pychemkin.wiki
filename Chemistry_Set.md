@@ -1,4 +1,5 @@
- The Chemistry Set is a core component in PyChemkin, responsible for managing all reaction mechanism data required for chemical kinetics simulations. It ensures that the necessary mechanism files are properly loaded, validated, and prepared before any reactor calculations can be executed.
+## Overview
+The Chemistry Set is a core component in PyChemkin, responsible for managing all reaction mechanism data required for chemical kinetics simulations. It ensures that the necessary mechanism files are properly loaded, validated, and prepared before any reactor calculations can be executed.
 
 ## Required Mechanism Data
 Before initiating a simulation, PyChemkin must preprocess a consistent collection of mechanism inputs, which may include:
