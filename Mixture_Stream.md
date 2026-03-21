@@ -12,8 +12,6 @@
 
 Closed‑system reactors operate on Mixtures, while open‑system reactors use Streams. Most PyChemkin workflows consist of creating, modifying, and transforming these objects.
 
-<img src="images/mixture_concept.png" alt="Mixture concept" width="600">
-
 ---
 
 ## Capabilities
@@ -26,6 +24,8 @@ Mixture/Stream objects include a wide set of utilities for:
 - computing equilibrium states subject to constraints
 
 Running a PyChemkin simulation can be viewed as executing a structured sequence of Mixture/Stream transformations that evolve initial conditions into final results (also represented by Mixtures or Streams).
+
+<img src="images/mixture_concept.png" alt="Mixture concept" width="600">
 
 ---
 
