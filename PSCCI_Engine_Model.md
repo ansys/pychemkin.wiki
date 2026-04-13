@@ -3,6 +3,8 @@
 ## Overview
 This wiki documents the Pseudo‑chastic Stratified‑Charged Compression‑Ignition (PSCCI) engine model, a PyChemkin-only feature designed to capture turbulence micro‑mixing effects in stratified Charged CI engines.
 
+---
+
 ## Multi‑zone Stratified‑Charged CI Engine Model
 The base multi‑zone SCCI model is built on the following assumptions:
 
@@ -34,6 +36,7 @@ The model is called “pseudo‑chastic” because:
 Mixing events occur less frequently than in fully stochastic PDF models.
 This approach bridges deterministic multi‑zone modeling and stochastic turbulence representation at manageable computational cost.
 
+---
 
 ## Micro‑mixing Effects on HCCI Simulation Results
 A representative multi‑zone SCCI case demonstrates the impact of micro‑mixing.
@@ -44,6 +47,8 @@ A representative multi‑zone SCCI case demonstrates the impact of micro‑mixin
 - Modified Curl’s mixing coefficient: $C_{mix}$ = 1.0
 
 <img src="images/PSCCI_compare_model.png" alt="SCCI vs PSCCI" width="600">
+
+---
 
 ## Effects of the Scalar Mixing Time Scale
 The scalar mixing time scale τ controls turbulence mixing intensity.
@@ -62,6 +67,8 @@ The scalar mixing time scale τ controls turbulence mixing intensity.
 
 Key Observation
 For τ = 0.1 s, the predicted pressure trace shows minimal deviation from no‑mixing results, indicating weak turbulence interaction at large time scales.
+
+---
 
 ## Effects of the Mixing Model Parameter
 The parameter $C_{mix}$ governs how completely particle pairs mix during a micro‑mixing event.
