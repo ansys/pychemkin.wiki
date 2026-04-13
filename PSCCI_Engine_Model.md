@@ -27,6 +27,8 @@ On top of the deterministic fluid‑zone formulation, a stochastic particle fram
 - Bulk fluid motion does not directly transport species or enthalpy between zones.
 - A micro‑scale turbulence mixing process governs exchange between particles originating from different zones.
 
+<img src="images/PSCCI_zones.png" alt="PSCCI zones" width="600">
+
 The model is called “pseudo‑chastic” because:
 
 Mixing events occur less frequently than in fully stochastic PDF models.
