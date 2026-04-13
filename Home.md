@@ -40,5 +40,12 @@ Additionally, PyChemkin introduces several concepts to take advantages of the ob
 
 ---
 
+## Advanced Examples
+
+- **[[Pseudo-chastic SCCI Eninge Model | PSCCI_model]]**
+
+
+---
+
 ## Summary
 PyChemkin provides a modern, Pythonic interface to the powerful Chemkin [[simulation framework | Running_Simulation]], enabling enhanced automation, customization, and streamlined integration into scientific and engineering workflows.
