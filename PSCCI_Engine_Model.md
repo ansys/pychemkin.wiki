@@ -46,6 +46,7 @@ A representative multi‑zone SCCI case demonstrates the impact of micro‑mixin
 - Scalar mixing time scale: τ = 0.01 s
 - Modified Curl’s mixing coefficient: $C_{mix}$ = 1.0
 
+
 <img src="images/PSCCI_compare_model.png" alt="SCCI vs PSCCI" width="600">
 
 ---
@@ -66,6 +67,7 @@ The scalar mixing time scale τ controls turbulence mixing intensity.
 <img src="images/PSCCI_compare_mixing_time.png" alt="mixing time impact" width="600">
 
 Key Observation
+
 For τ = 0.1 s, the predicted pressure trace shows minimal deviation from no‑mixing results, indicating weak turbulence interaction at large time scales.
 
 ---
@@ -77,6 +79,7 @@ The parameter $C_{mix}$ governs how completely particle pairs mix during a micro
 - Smaller $C_{mix}$ values result in incomplete mixing.
 
 <img src="images/PSCCI_compare_Cmix.png" alt="model coeff impact" width="600">
+
 
 Observed Trends
 
