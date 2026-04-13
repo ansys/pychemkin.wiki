@@ -42,7 +42,7 @@ Additionally, PyChemkin introduces several concepts to take advantages of the ob
 
 ## Advanced Examples
 
-- **[[Pseudo-chastic SCCI Eninge Model | PSCCI_model]]**
+- **[[Pseudo-chastic SCCI Eninge Model | PSCCI_Engine_Model]]**
 
 
 ---
