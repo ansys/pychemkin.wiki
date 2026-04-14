@@ -43,6 +43,7 @@ Additionally, PyChemkin introduces several concepts to take advantages of the ob
 ## Advanced Examples
 
 - **[[Pseudo-chastic SCCI Eninge Model | PSCCI_Engine_Model]]**
+- **[[Engine Operating Parameters Optimization | Multi_Objective_Optimization]]**
 
 
 ---
