@@ -67,9 +67,9 @@ To analyze the optimization results:
 - Solutions near the **Pareto frontier** are highlighted
 - The selected optimal solution is explicitly marked on all plots
 
-<img src="images/SI_opt_obj_space.png" alt="Objective space" width="600">
-
 <img src="images/SI_opt_designspace.png" alt="Design Space" width="600">
+
+<img src="images/SI_opt_obj_space.png" alt="Objective space" width="600">
 
 ---
 
