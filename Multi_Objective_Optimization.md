@@ -21,9 +21,9 @@ The primary goal is to determine the optimal combination of:
 
 such that the engine achieves:
 
-- **Maximum power output**
-- **Minimal nitric oxide (NO) emissions**
-- **Zero engine knock occurrences**
+- **Maximum power output** [objective]
+- **Minimal nitric oxide (NO) emissions** [objective]
+- **Zero engine knock occurrences** [constraint]
 
 ---
 
