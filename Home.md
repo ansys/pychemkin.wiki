@@ -55,4 +55,4 @@ PyChemkin provides a modern, Pythonic interface to the powerful Chemkin [[simula
 
 ## Download
 
-The PyChemkin package wheel file can be downloaded from the [*ansys-chemkin-core* project page](https://pypi.org/project/ansys-chemkin-core/) at *pypi.org*.
+The PyChemkin package wheel file can be downloaded directly from the *PyPI* repository: [*ansys-chemkin-core* project page](https://pypi.org/project/ansys-chemkin-core/).
