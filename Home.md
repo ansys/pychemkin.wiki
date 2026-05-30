@@ -50,3 +50,9 @@ Additionally, PyChemkin introduces several concepts to take advantages of the ob
 
 ## Summary
 PyChemkin provides a modern, Pythonic interface to the powerful Chemkin [[simulation framework | Running_Simulation]], enabling enhanced automation, customization, and streamlined integration into scientific and engineering workflows.
+
+---
+
+## Download
+
+The PyChemkin package wheel file can be downloaded from the [*ansys-chemkin-core* project page](https://pypi.org/project/ansys-chemkin-core/) at *pypi.org*.
