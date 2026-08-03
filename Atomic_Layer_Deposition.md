@@ -5,17 +5,10 @@
 Atomic Layer Deposition (ALD) is a thin-film deposition process that uses alternating gas pulses.  
 Unlike conventional CVD, ALD is a transient process with ideally self-limiting surface chemistry, enabling layer-by-layer growth. Film thickness is primarily controlled by the number of ALD cycles.
 
----
-
-## Why ALD Is Useful
-
+The advantages of the ALD process are:
 - Better process control than CVD
 - More conformal film deposition
 - Tradeoff: lower deposition rates, longer process times, and higher cost
-
-## Process Optimization Goal
-
-A key objective is to reduce precursor waste by minimizing gas that passes through the reactor without reacting at the surface, while still achieving complete substrate coverage.
 
 ## Why Use a Transient PSR Model
 
@@ -30,12 +23,18 @@ The transient PSR model helps:
 
 ---
 
-## What This Example Demonstrates
+## Process Optimization Goal
 
-This project shows how to set up and run an ALD process simulation using the transient PSR model with multiple inlets.
-The ALD process runs in cycles in which the inlets of different gas compositions will be turned ON and OFF in terms.
-The inlets have different flow-rate profiles, and only one inlet can be ON at any given moments.  
-The reaction mechanism is alumina ALD and is described in Section 5.4.4 of the **Chemkin Tutorial** manual.
+A key objective is to reduce precursor waste by minimizing gas that passes through the reactor without reacting at the surface, while still achieving complete substrate coverage.
+
+The transient PSR model with multiple inlets is employed to set up and run an ALD process simulation.
+Since the ALD process runs in cycles, the inlets of different gas compositions will be turned ON and OFF in terms.
+This is achieved by assigning different flow-rate profiles to the inlets. The inlet flow rates can be plotted to visually confirm that only one inlet is ON at any given moments.
+
+The reaction mechanism is **alumina ALD** from *trimethylaluminum (TMA)* and *ozone*. This mechanism is deliberately simplistic *for illustration purposes only*
+and not used as a source of kinetic data for this process. Detail information about this alumina ALD mechanism is given in Section 5.4.4 of the **Chemkin Tutorial** manual.
+
+---
 
 ## Result Visualization
 
