@@ -77,5 +77,3 @@ To analyze the optimization results:
 
 - Detailed documentation of the **Chemkin 0-D SI engine model** is available on the *Ansys Product Help* website
 - Additional information on multi-objective optimization techniques and tools can be found at **https://pymoo.org**
-
-``
