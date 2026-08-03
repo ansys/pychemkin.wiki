@@ -14,7 +14,7 @@ These models represent spatially simplified reactors useful for fundamental kine
 - 0‑D SI engine model
 - Plug Flow Reactor (PFR)*
 - Perfectly Stirred Reactor (PSR)*
-- Transient Perfectly Stirred Reactor (Trans OSR)*
+- Transient Perfectly Stirred Reactor (Trans PSR)*
 - Shock tube models
 - ZND detonation wave model
 - PSR network model
