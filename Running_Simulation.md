@@ -3,7 +3,9 @@ The overall process for setting up and running reactor simulations in PyChemkin 
 
 Unlike the Ansys Chemkin graphical environment, PyChemkin does not display a visual reactor layout. Instead, all configuration steps are performed through Python objects and scripts. For experienced Chemkin users, this difference represents only a minor adjustment, as the underlying methodologies, concepts, and data structures remain consistent and intuitive.
 
-<img src="images/workflow.png" alt="Simulation workflow" width="600">
+<div align="center">
+  <img src="images/workflow.png" alt="Simulation workflow" width="600">
+</div>
 
 ## Examples
 PyChemkin offers a collection of <a href="https://chemkin.docs.pyansys.com/version/stable/examples/index.html">online examples</a> designed to help users quickly understand and apply its simulation capabilities. These examples demonstrate how to construct mixtures, configure reactor models, and perform post‑processing within Python. All examples can be downloaded from <a href="https://github.com/ansys/pychemkin/tree/main/examples">here</a>.
