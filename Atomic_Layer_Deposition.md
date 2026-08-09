@@ -43,7 +43,9 @@ Typical results from an ALD simulation include the time profiles of
 - the site fractions of the surface species
 - the linear deposition rate
 
-<img src="images/plot_trans_PSR_ALD.png" alt="0-D ALD results" width="600">
+<div align="center">
+  <img src="images/plot_trans_PSR_ALD.png" alt="0-D ALD results" width="600">
+</div>
 
 ---
 
