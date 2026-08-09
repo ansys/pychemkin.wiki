@@ -1,7 +1,9 @@
 ## Overview
 Reactor models in PyChemkin represent computational modules that simulate the evolution of chemically reacting systems under defined initial conditions. Each reactor acts as a transformation engine that converts one or more input Mixtures into a resulting state—or a trajectory of states—based on the governing physics and chemical kinetics. PyChemkin adopts a “black‑box” treatment of reactors, where users supply initial Mixture or Stream conditions and retrieve the calculated outputs as Mixtures or Streams.
 
-<img src="images/mixture_concept.png" alt="Mixture concept" width="500">
+<div align="center">
+  <img src="images/mixture_concept.png" alt="Mixture concept" width="500">
+</div>
 
 ## Reactor Model Categories
 PyChemkin supports a range of Chemkin‑compatible reactor models commonly used for combustion, kinetics studies, and mechanism validation. These models are grouped into two primary categories.
