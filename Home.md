@@ -6,7 +6,7 @@
 **PyChemkin** extends Chemkin functionality into the Python ecosystem, enabling programmatic control, customization, and automation of Chemkin workflows. It provides access to core Chemkin property utilities, reaction rate functions, and commonly used reactor models.
 
 <div align="center">
-  <img src="images/chemkin_core_logo.png" alt="chemkin logo" width="450">
+  <img src="images/chemkin_core_logo.png" alt="chemkin logo" width="300">
 </div>
 
 ---
