@@ -29,7 +29,9 @@ On top of the deterministic fluid‑zone formulation, a stochastic particle fram
 - Bulk fluid motion does not directly transport species or enthalpy between zones.
 - A micro‑scale turbulence mixing process governs exchange between particles originating from different zones.
 
-<img src="images/PSCCI_zones.png" alt="PSCCI zones" width="600">
+<div align="center">
+  <img src="images/PSCCI_zones.png" alt="PSCCI zones" width="600">
+</div>
 
 The model is called “pseudo‑chastic” because:
 
@@ -46,8 +48,9 @@ A representative multi‑zone SCCI case demonstrates the impact of micro‑mixin
 - Scalar mixing time scale: τ = 0.01 s
 - Modified Curl’s mixing coefficient: $C_{mix}$ = 1.0
 
-
-<img src="images/PSCCI_compare_model.png" alt="SCCI vs PSCCI" width="600">
+<div align="center">
+  <img src="images/PSCCI_compare_model.png" alt="SCCI vs PSCCI" width="600">
+</div>
 
 ---
 
@@ -64,7 +67,9 @@ The scalar mixing time scale τ controls turbulence mixing intensity.
    - Weaker mixing
    - Results closer to the no‑mixing case
 
-<img src="images/PSCCI_compare_mixing_time.png" alt="mixing time impact" width="600">
+<div align="center">
+  <img src="images/PSCCI_compare_mixing_time.png" alt="mixing time impact" width="600">
+</div>
 
 Key Observation
 
@@ -78,7 +83,9 @@ The parameter $C_{mix}$ governs how completely particle pairs mix during a micro
 - Larger $C_{mix}$ values move particle states closer to their pair‑wise mean.
 - Smaller $C_{mix}$ values result in incomplete mixing.
 
-<img src="images/PSCCI_compare_Cmix.png" alt="model coeff impact" width="600">
+<div align="center">
+  <img src="images/PSCCI_compare_Cmix.png" alt="model coeff impact" width="600">
+</div>
 
 
 Observed Trends
