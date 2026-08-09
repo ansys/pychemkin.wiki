@@ -23,7 +23,9 @@ Mixture/Stream objects include a wide set of utilities for:
 - merging or combining mixtures
 - computing equilibrium states subject to constraints
 
-<img src="images/mixture_stream.png" alt="Mixture features" width="600">
+<div align="center">
+  <img src="images/mixture_stream.png" alt="Mixture features" width="600">
+</div>
 
 Running a PyChemkin simulation can be viewed as executing a structured sequence of Mixture/Stream transformations that evolve initial conditions into final results (also represented by Mixtures or Streams).
 
