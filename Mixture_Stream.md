@@ -59,4 +59,6 @@ PyChemkin supports multiple approaches for specifying species composition:
 
 For combustion applications, PyChemkin can also construct fuel‑oxidizer mixtures using an equivalence ratio, provided the individual fuel and oxidizer Mixtures/Streams have already been defined.
 
-<img src="images/create_operation.png" alt="Ways to set Mixture composition" width="300">
+<div align="center">
+  <img src="images/create_operation.png" alt="Ways to set Mixture composition" width="300">
+</div>
