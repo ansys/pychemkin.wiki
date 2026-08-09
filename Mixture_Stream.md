@@ -29,7 +29,9 @@ Mixture/Stream objects include a wide set of utilities for:
 
 Running a PyChemkin simulation can be viewed as executing a structured sequence of Mixture/Stream transformations that evolve initial conditions into final results (also represented by Mixtures or Streams).
 
-<img src="images/mixture_concept.png" alt="Mixture concept" width="600">
+<div align="center">
+  <img src="images/mixture_concept.png" alt="Mixture concept" width="600">
+</div>
 
 ---
 
