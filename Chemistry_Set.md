@@ -22,4 +22,6 @@ PyChemkin allows multiple Chemistry Sets to exist within the same project enviro
 ## Workflow Integration
 Reactive simulation workflows in PyChemkin—whether involving batch reactors, PSRs, PFRs, or flame models—all depend on the currently active Chemistry Set. By switching active sets, users can rapidly iterate through different mechanisms while maintaining a consistent simulation script.
 
-<img src="images/chemistry_set.png" alt="Chemistry set" width="600">
+<div align="center">
+  <img src="images/chemistry_set.png" alt="Chemistry set" width="600">
+</div>
