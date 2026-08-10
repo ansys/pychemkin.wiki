@@ -1,13 +1,18 @@
 # PyChemkin and Ansys Chemkin
 
-<p align="center">
-  <img src="images/chemkin_core_logo.png" alt="chemkin logo" width="300">
-</p>
-
 ## Overview
-**Ansys Chemkin** is a leading software suite for modeling complex, chemically reacting systems. Extensively validated across a broad range of chemistry applications, it is recognized for its exceptional computational speed and its ability to model idealized reacting flows. These capabilities allow engineers and researchers to obtain critical insights prior to physical or production‑level testing.
-
-**PyChemkin** extends Chemkin functionality into the Python ecosystem, enabling programmatic control, customization, and automation of Chemkin workflows. It provides access to core Chemkin property utilities, reaction rate functions, and commonly used reactor models.
+<table>
+  <tr>
+    <td valign="top">
+      <b><strong>Ansys Chemkin</strong> is a leading software suite for modeling complex, chemically reacting systems. Extensively validated across a broad range of chemistry applications, it is recognized for its exceptional computational speed and its ability to model idealized reacting flows. These capabilities allow engineers and researchers to obtain critical insights prior to physical or production‑level testing.
+      <br><br>
+      <b><strong>PyChemkin</string> extends Chemkin functionality into the Python ecosystem, enabling programmatic control, customization, and automation of Chemkin workflows. It provides access to core Chemkin property utilities, reaction rate functions, and commonly used reactor models.
+    </td>
+    <td align="center" width="250px" valign="middle">
+      <img src="images/chemkin_core_logo.png" alt="chemkin logo" width="200"><br>
+      <sub><b>Chemkin Core</b></sub>
+    </td>
+  </table>
 
 ---
 
