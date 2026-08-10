@@ -10,7 +10,7 @@
     </td>
     <td align="center" width="250px" valign="middle">
       <img src="images/chemkin_core_logo.png" alt="chemkin logo" width="200"><br>
-      <sub><b>Chemkin Core</b></sub>
+      <sub><b>Powered by Chemkin</b></sub>
     </td>
   </table>
 
