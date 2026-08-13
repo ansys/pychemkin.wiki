@@ -51,4 +51,5 @@ Typical results from an ALD simulation include the time profiles of
 
 ## References and Additional Resources
 
-- Detailed documentation of the **Atomic Layer Deposition** is available on the *Ansys Product Help* website
+- Detailed documentation of the **Atomic Layer Deposition** is available on the *Ansys Product Help* website.
+- The 1-D **Transient Stagnation Flow Reactor** is also applied to simulate the same ALD process, see Section 5.2.1.2.2 of the **Chemkin Tutorial** manual for more information.
