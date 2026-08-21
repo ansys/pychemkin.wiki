@@ -62,15 +62,17 @@ The optimization process evaluates engine performance using the following metric
 
 To analyze the optimization results:
 
-- Operating parameters are visualized in the **design space**
-- Objective metrics are plotted in the **objective space**
-- Solutions near the **Pareto frontier** are highlighted
-- The selected optimal solution is explicitly marked on all plots
+- Objective metrics are plotted in the **objective space** with the **Pareto frontier** approximated by the "best" solutions
+- Operating parameters of the "best" solutions are visualized in the **design space**
+- The selected optimal solution can be clearly identified by the markings on both plots
+- **Correlation** between the operating parameter and the objective can be visualized
 
 <div align="center">
+  <img src="images/SI_opt_obj_space.png" alt="Objective space" width="600">
+
   <img src="images/SI_opt_designspace.png" alt="Design Space" width="600">
 
-  <img src="images/SI_opt_obj_space.png" alt="Objective space" width="600">
+  <img src="images/plot_SI_engine_optimization_correlation2.png" alt="Correlation" width="600">
 </div>
 
 ---
