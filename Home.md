@@ -54,6 +54,7 @@ Additionally, PyChemkin introduces several concepts to take advantages of the ob
 - **[[Pseudo-chastic SCCI Eninge Model | PSCCI_Engine_Model]]**
 - **[[Engine Operating Parameters Optimization | Multi_Objective_Optimization]]**
 - **[[Simulating Atomic Layer Deposition Process | Atomic_Layer_Deposition]]**
+- **[[Soot Prediction in Diffusion Flame | Diffusion_Flame_Soot]]**
 
 
 ---
