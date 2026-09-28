@@ -102,6 +102,10 @@ diameter, number_density = soot_pdf.get_lognormal_pdf(
 
 The values in this example correspond to a carbon core unit of `12 g/mol`, a soot bulk density of `1.8 g/cm3`, and a minimum inception class of `32`. They must be consistent with the mechanism and solution being analyzed. The returned size coordinate is converted to primary-particle volume in `micron3` by the example, and the plotted ordinate is number density in `1/cm3`.
 
+<div align="center">
+  <img src="images/plot_diffusion_flame_soot.png" alt="diffusion flame soot results" width="600">
+</div>
+
 ## Interpreting and validating results
 
 When using the model for a new diffusion flame, check the following items:
