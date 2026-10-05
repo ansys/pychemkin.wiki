@@ -108,15 +108,6 @@ The values in this example correspond to a carbon core unit of `12 g/mol`, a soo
 
 ## Interpreting and validating results
 
-When using the model for a new diffusion flame, check the following items:
-
-- Confirm that the XML solution contains the requested variable names and units. Variable labels and units can be queried from the solution group.
-- Confirm that the gas mechanism contains the intended PAH precursor chemistry and that the surface mechanism contains the intended inception, growth, and oxidation reactions.
-- Keep the inception class, core molecular mass, and bulk density used for post-processing consistent with the particle definition in the mechanism.
-- Sample locations from the actual distance array rather than assuming that a requested coordinate is an exact solution point.
-- Compare predicted volume fraction and size statistics with measurements or published correlations for the same pressure, strain rate, fuel, oxidizer, and boundary conditions.
-- Use rate-of-production and sensitivity analyses to determine whether a volume-fraction trend is controlled by precursor formation, nucleation, surface growth, PAH deposition, or oxidation.
-
 The soot model is sensitive to the gas-phase precursor mechanism, surface rate parameters, particle properties, transport assumptions, and the assumed distribution shape. Agreement in soot volume fraction alone does not establish that the predicted particle number or size distribution is correct.
 
 ## Related example
