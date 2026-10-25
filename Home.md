@@ -56,6 +56,12 @@ Additionally, PyChemkin introduces several concepts to take advantages of the ob
 - **[[Simulating Atomic Layer Deposition Process | Atomic_Layer_Deposition]]**
 - **[[Soot Prediction in Diffusion Flame | Diffusion_Flame_Soot]]**
 
+---
+
+## Advanced Ansys Chemkin Reactor Models
+Some Chemkin reactor models that are *NOT* ported to PyChemkin:
+
+- **[[Ansys Chemkin 0-D DI Engine Model | Chemkin_0D_DI_Engine_Model]]**
 
 ---
 
