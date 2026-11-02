@@ -2,17 +2,6 @@
 
 > **Availability:** The 0-D DI engine model is part of Ansys Chemkin only.[^pychemkin]
 
-## Contents
-
-- [Overview](#overview)
-- [Key advantages](#key-advantages)
-- [How the model works](#how-the-model-works)
-- [Major sub-models](#major-sub-models)
-- [Typical applications](#typical-applications)
-- [Setting up a DI engine simulation](#setting-up-a-di-engine-simulation)
-- [Practical tips](#practical-tips)
-- [Further reading](#further-reading)
-
 ---
 
 ## Overview
